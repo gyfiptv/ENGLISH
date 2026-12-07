@@ -12574,96 +12574,78 @@ http://190.93.224.42/LIGA-1-MAX/index.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪① LIGA-1-MAX PE |ᴰ+ 1080ᴾ (04)
 http://190.93.224.42/LIGA-1-MAX/playlist.mpd
 
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (01)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (01)
 http://181.224.255.210:8001/play/a0sb/index.m3u8?hls
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (02)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (02)
 http://181.224.255.210:8001/play/a0sb/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (03)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (03)
 http://181.224.255.210:8001/play/a0sb/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (01)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt1)
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX Pᵉʳᵘ *FHD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX Pᵉʳᵘ *FHD (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX Pᵉʳᵘ *FHD (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1829
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1829
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *SD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95657.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *SD (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95657.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *SD (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95657
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *HD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95416.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *HD (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95416.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX Pᵉʳᵘ *HD (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95416
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *FHD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101849.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *FHD (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101849.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD(opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *FHD(03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/101849
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *HQ (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101850.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *HQ (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101850.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX Pᵉʳᵘ *HQ (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/101850
 
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/109549
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95417
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 MAX Pᵉʳᵘ *FHD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95337.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 MAX Pᵉʳᵘ *FHD (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95337.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 MAX Pᵉʳᵘ *FHD (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95337
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt1)
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/109549
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95417
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95656.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (02)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95656.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (03)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95656
 
 
@@ -12674,19 +12656,19 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/30423.ts
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* SKY SPORTS Premier League | LALIGA *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/30423
 
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LaLiga TV | por M+ *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.ts
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LaLiga TV | por M+ *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LaLiga TV | por M+ *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1830
-
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/2000.ts
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/2000.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/2000
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1999
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *FHD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.m3u8
@@ -12695,12 +12677,6 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.ts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *FHD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1830
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1999
 
 
 
@@ -12717,7 +12693,12 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="MonterricoTV.pe" tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Monterrico TV | Sports (1080p) [Not 24/7]
 https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
 
-
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR PLUS Pᵉʳᵘ *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1827.m3u8
@@ -12764,18 +12745,25 @@ http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① NICKELODEON (02)
 http://190.93.224.42/NICK/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪a03o CANAL N | PE LAT ˢᴰ480ᴾ (01)
+http://38.250.174.39:8199/play/a03o/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪a03o CANAL N | PE LAT ˢᴰ480ᴾ (02)
+http://38.250.174.39:8199/play/a03o/index.m4s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪a03o CANAL N | PE LAT ˢᴰ480ᴾ (03)
+http://38.250.174.39:8199/play/a03o/index.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *SD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/17279.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *SD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/17279.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *SD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/17279
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/17280.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/17280.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xytvw3J.png" group-title="🇵🇪PERU",🇵🇪* CANAL N *HQ (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/17280
 
 
