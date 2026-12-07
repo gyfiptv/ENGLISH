@@ -6432,6 +6432,13 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
+#EXTINF:-1 group-title="🇪🇸ESPAÑA",🇪🇸* TDP TELEDEPORTE RTVE *HD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1824.m3u8
+#EXTINF:-1 group-title="🇪🇸ESPAÑA",🇪🇸* TDP TELEDEPORTE RTVE *HD (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1824.ts
+#EXTINF:-1 group-title="🇪🇸ESPAÑA",🇪🇸* TDP TELEDEPORTE RTVE *HD (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1824
+
 #EXTINF:-1 group-title="🇪🇸ESPAÑA",🇪🇸* A3 CINE *FHD
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/53381.ts
 #EXTINF:-1 group-title="🇪🇸ESPAÑA",🇪🇸* A3 SERIES *FHD
@@ -6785,17 +6792,20 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
-#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="🇦🇷ARGENTINA",🇦🇷★ TVP AR (opt1)
-http://alfa.7057460.xyz:2095/live/Frulz2022/Junio2022/7493.m3u8
-#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="🇦🇷ARGENTINA",🇦🇷★ TVP AR (opt2)
-http://alfa.7057460.xyz:2095/live/omarceja/MOC3om8611c7j/7493.ts
+
+#EXTINF:-1 group-title="🇦🇷ARGENTINA",🇦🇷* TyC Sports AR *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.m3u8
+#EXTINF:-1 group-title="🇦🇷ARGENTINA",🇦🇷* TyC Sports AR *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.ts
+#EXTINF:-1 group-title="🇦🇷ARGENTINA",🇦🇷* TyC Sports AR *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1832
 
 
-#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/4hYYpiu.png" tvg-id="TVPublica.ar" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
+#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/28419.m3u8
-#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/4hYYpiu.png" tvg-id="TVPublica.ar" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
+#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/28419.ts
-#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/4hYYpiu.png" tvg-id="TVPublica.ar" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
+#EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HQ
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/28419
 
 #EXTINF:-1 tvg-name="Televisión Pública Ⓨ" tvg-logo="https://i.imgur.com/4hYYpiu.png" tvg-id="TVPublica.ar" group-title="🇦🇷ARGENTINA",🇦🇷* AR | TV PUBLICA *HD
@@ -11906,78 +11916,77 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪① AMERICA-TV 4 PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪① AMERICA-TV 4 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/AMERICA-TV/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪① AMERICA-TV 4 PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/AMERICA-TV/index.mpd
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪① AMERICA-TV 4 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/AMERICA-TV/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV 9 PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/ATV/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV 9 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/ATV/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV 9 PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/ATV/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV 9 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/ATV/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-PLUS+ PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/ATV-PLUS/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-PLUS+ PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/ATV-PLUS/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-PLUS+ PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/ATV-PLUS/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-PLUS+ PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/ATV-PLUS/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-SUR PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/ATV-SUR/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-SUR PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/ATV-SUR/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-SUR PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/ATV-SUR/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① ATV-SUR PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/ATV-SUR/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① AUTENTICA-TV PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/AUTENTICA-TV/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① AUTENTICA-TV PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/AUTENTICA-TV/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① AUTENTICA-TV PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/AUTENTICA-TV/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① AUTENTICA-TV PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/AUTENTICA-TV/playlist.mpd
+
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AXN (01)
 http://190.93.224.42/AXN/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AXN (02)
 http://190.93.224.42/AXN/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AMERICA-TV PE (01)
-http://190.93.224.42/AMERICA-TV/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AMERICA-TV PE (02)
-http://190.93.224.42/AMERICA-TV/index.mpd
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a017 ATV PE | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a017/index.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV PE (01)
-http://190.93.224.42/ATV/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV PE (02)
-http://190.93.224.42/ATV/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV-PLUS+ PE (01)
-http://190.93.224.42/ATV-PLUS/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV-PLUS+ PE (02)
-http://190.93.224.42/ATV-PLUS/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV-SUR PE (01)
-http://190.93.224.42/ATV-SUR/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ATV-SUR PE (02)
-http://190.93.224.42/ATV-SUR/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AUTENTICA-TV PE (01)
-http://190.93.224.42/AUTENTICA-TV/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① AUTENTICA-TV PE (02)
-http://190.93.224.42/AUTENTICA-TV/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pj AMERICA TELEVISION
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pj AMERICA TELEVISION PE
 http://181.224.255.210:8001/play/a0pj/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pj AMERICA TELEVISION
-http://181.224.255.210:8001/play/a0pj/index.mpd?hls
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sn ATV Sur
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sn ATV Sur PE
 http://181.224.255.210:8001/play/a0sn/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sn ATV Sur
-http://181.224.255.210:8001/play/a0sn/index.mpd?hls
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sy ATV+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sy ATV+ PE
 http://181.224.255.210:8001/play/a0sy/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sy ATV+
-http://181.224.255.210:8001/play/a0sy/index.mpd?hls
-
-
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1136.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1136.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1136
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HQ (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1135.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HQ (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1135.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HQ (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1135
-
-
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ¹ AMERICA TV (opt1)
 http://disfruta.net:80/fpavas/raZFGMA7GT/522
-#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ² AMERICA TV (opt2)
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ¹ AMERICA TV (opt2)
 http://disfruta.net:80/live/fpavas/raZFGMA7GT/522.m3u8
-#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ² AMERICA TV (opt3)
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ¹ AMERICA TV (opt3)
 http://disfruta.net:80/live/fpavas/raZFGMA7GT/522.ts
 
 
-#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ¹ AMERICA TV (opt1)
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ² AMERICA TV (opt1)
 http://xsport1.me/fpavas/raZFGMA7GT/522
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/512px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="🇵🇪PERU",🇵🇪ᴾᴱ² AMERICA TV (opt2)
 http://xsport1.me/live/fpavas/raZFGMA7GT/522.m3u8
@@ -11986,18 +11995,28 @@ http://xsport1.me/live/fpavas/raZFGMA7GT/522.ts
 
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1832
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HQ (opt1)
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *SD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1136.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *SD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1136.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *SD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1136
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1135.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1135.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* ATV *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1135
+
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1134.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HQ (opt2)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1134.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HQ (opt3)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1134
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* AMERICA TV *FHD (opt1)
@@ -12009,50 +12028,67 @@ http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1133
 
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ (01)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/17282.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ (02)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/17282.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ (03)
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/17282
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2 (01)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/92772.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2 (02)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/92772.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HQ | op2 (03)
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/92772
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *SD | op2 (01)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/6093.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *SD | op2 (02)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/6093.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *HD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *SD | op2 (03)
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/6093
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2 (01)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/5427.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2 (02)
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/5427.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | AMERICA TV *FHD | op2 (03)
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/5427
 
+
+
+#EXTINF:-1 tvg-id="AutenticaTelevision.pe" tvg-logo="https://i.imgur.com/bEJK3RN.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Auténtica Televisión | Moyobamba PE (01)
+https://live.obslivestream.com/autenticatvmux/index.m3u8
+#EXTINF:-1 tvg-name="🇵🇪PERU" tvg-logo="https://cdn.m3u.cl/logo/1089_Autentica_TV.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Autentica TV | Moyobamba PE (02)
+https://live.obslivestream.com/autenticatvmux/playlist.m3u8
+#EXTINF:-1 tvg-name="🇵🇪PERU" tvg-logo="https://cdn.m3u.cl/logo/1089_Autentica_TV.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Autentica TV | Moyobamba PE (03)
+https://live.obslivestream.com/autenticatvmux/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ AsiriTV PE | Culture (720p) [01]
+https://video2.lhdserver.es/asiritv/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ AsiriTV PE | Culture (720p) [02]
+https://video2.lhdserver.es/asiritv/live.m3u8
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pj AMERICA TELEVISION 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0pj/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pj AMERICA TELEVISION 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0pj/index.mpd?hls
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sn ATV Sur 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0sn/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sn ATV Sur 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0sn/index.mpd?hls
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sy ATV+ 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0sy/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sy ATV+ 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0sy/index.mpd?hls
 
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/694_Antares_TV.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Antares TV | PE
 https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/05gwtk2.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Antares Televisión (720p)
 https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="AutenticaTelevision.pe" tvg-logo="https://i.imgur.com/bEJK3RN.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Auténtica Televisión | Moyobamba PE (opt1)
-https://live.obslivestream.com/autenticatvmux/index.m3u8
-#EXTINF:-1 tvg-name="🇵🇪PERU" tvg-logo="https://cdn.m3u.cl/logo/1089_Autentica_TV.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ Autentica TV | Moyobamba PE (opt2)
-https://live.obslivestream.com/autenticatvmux/index.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ AsiriTV PE | Culture (720p) [Not 24/7]
-https://video2.lhdserver.es/asiritv/live.m3u8
-
-
-
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 B 🇵🇪 Peru 🌎📺
@@ -12061,21 +12097,25 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① BETHEL PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① BETHEL PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/BETHEL/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① BETHEL PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① BETHEL PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/BETHEL/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① BETHEL PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/BETHEL/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① BETHEL PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/BETHEL/playlist.mpd
 
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0fv BETHEL TV
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0fv BETHEL TV 1080ᴾ (01)
 http://181.224.255.210:8001/play/a0fv/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0fv BETHEL TV
-http://181.224.255.210:8001/play/a0fv/index.mpd?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0fv BETHEL TV 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0fv/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0fv BETHEL TV 1080ᴾ (03)
+http://181.224.255.210:8001/play/a0fv/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0zv BETHEL TV
-http://181.224.255.210:8001/play/a0zv/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0zv BETHEL TV
-http://181.224.255.210:8001/play/a0zv/index.mpd?hls
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a056 BETHEL TV | LATAM 1080ᴾ
+http://209.45.101.130:8040/play/a056/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 C 🇵🇪 Peru 🌎📺
@@ -12088,21 +12128,27 @@ http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① COMEDY-CENTRAL (02)
 http://190.93.224.42/COMEDY-CENTRAL/index.mpd
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/696_Cultura_24_TV.png" group-title="🇵🇪PERU",🇵🇪☑ Cultura 24 TV | ᴾᴱᴿᵘ (opt1)
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/696_Cultura_24_TV.png" group-title="🇵🇪PERU",🇵🇪☑ Cultura 24 TV | ᴾᴱᴿᵘ (01)
 https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/696_Cultura_24_TV.png" group-title="🇵🇪PERU",🇵🇪☑ Cultura 24 TV | ᴾᴱᴿᵘ (opt2)
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/696_Cultura_24_TV.png" group-title="🇵🇪PERU",🇵🇪☑ Cultura 24 TV | ᴾᴱᴿᵘ (02)
 https://www.opencaster.com/resources/hls_stream/cultura24.m3u8?PlaylistM3UCL
 
 
-#EXTINF:-1 tvg-id="Canal8Catacaos.pe" tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="🇵🇪PERU",🇵🇪☑ Canal 8 Catacaos ᴾᴱᴿᵘ
+#EXTINF:-1 tvg-id="Canal8Catacaos.pe" tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="🇵🇪PERU",🇵🇪☑ Canal 8 Catacaos ᴾᴱᴿᵘ (01)
 https://live.obslivestream.com/canal8/index.m3u8
-#EXTINF:-1 tvg-id="ControversiaTV.pe" tvg-logo="https://i.imgur.com/X7cPyP2.png" group-title="🇵🇪PERU",🇵🇪☑ Controversia TV ᴾᴱᴿᵘ
-https://live.obslivestream.com/controversiatv/index.m3u8
-#EXTINF:-1 tvg-id="CRTelevision.pe" tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="🇵🇪PERU",🇵🇪☑ CR Televisión Moyobamba ᴾᴱᴿᵘ
-https://live.obslivestream.com/crtvmux/index.m3u8
+#EXTINF:-1 tvg-id="Canal8Catacaos.pe" tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="🇵🇪PERU",🇵🇪☑ Canal 8 Catacaos ᴾᴱᴿᵘ (02)
+https://live.obslivestream.com/canal8/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalIPe.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Identidad_Peruana_ipe_2020.png/1200px-Identidad_Peruana_ipe_2020.png" group-title="🇵🇪PERU",🇵🇪☑ Canal IPe ᴾᴱᴿᵘ x
-https://cdnhd.iblups.com/hls/3f2cb1658d114f2693eff18d83199e67.m3u8
+#EXTINF:-1 tvg-id="ControversiaTV.pe" tvg-logo="https://i.imgur.com/X7cPyP2.png" group-title="🇵🇪PERU",🇵🇪☑ Controversia TV Moyopampa ᴾᴱᴿᵘ (01)
+https://live.obslivestream.com/controversiatv/index.m3u8
+#EXTINF:-1 tvg-id="ControversiaTV.pe" tvg-logo="https://i.imgur.com/X7cPyP2.png" group-title="🇵🇪PERU",🇵🇪☑ Controversia TV Moyopampa ᴾᴱᴿᵘ (02)
+https://live.obslivestream.com/controversiatv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CRTelevision.pe" tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="🇵🇪PERU",🇵🇪☑ CR Televisión Moyobamba ᴾᴱᴿᵘ (01)
+https://live.obslivestream.com/crtvmux/index.m3u8
+#EXTINF:-1 tvg-id="CRTelevision.pe" tvg-logo="https://i.imgur.com/oxycMeA.png" group-title="🇵🇪PERU",🇵🇪☑ CR Televisión Moyobamba ᴾᴱᴿᵘ (02)
+https://live.obslivestream.com/crtvmux/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 D 🇵🇪 Peru 🌎📺
@@ -12127,26 +12173,12 @@ http://190.93.224.42/DISNEY-JR/index.m3u8
 http://190.93.224.42/DISNEY-JR/index.mpd
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* DIRECTV D SPORTS URUGUAY *HD (opt1)
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* DIRECTV D SPORTS URUGUAY *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1834.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* DIRECTV D SPORTS URUGUAY *HD (opt2)
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* DIRECTV D SPORTS URUGUAY *HD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1834.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* DIRECTV D SPORTS URUGUAY *HD (opt3)
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* DIRECTV D SPORTS URUGUAY *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1834
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV UY *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1806.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV UY *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1806.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV UY *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1806
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV PLUS UY *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1805.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV PLUS UY *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1805.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* VTV PLUS UY *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1805
 
 
 
@@ -12155,17 +12187,56 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① EXITOSA 11 TV |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/EXITOSA/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① EXITOSA 11 TV |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/EXITOSA/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① EXITOSA 11 TV |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/EXITOSA/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① EXITOSA 11 TV |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/EXITOSA/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0so EXITOSA PE 480ᴾ (01)
+http://181.224.255.210:8001/play/a0so/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0so EXITOSA PE 480ᴾ (02)
+http://181.224.255.210:8001/play/a0so/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0so EXITOSA PE 480ᴾ (03)
+http://181.224.255.210:8001/play/a0so/index.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sm EXITOSA PE 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0sm/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sm EXITOSA PE 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0sm/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sm EXITOSA PE 1080ᴾ (03)
+http://181.224.255.210:8001/play/a0sm/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
+http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52884.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
+http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52884.ts
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/52884
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
+http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52885.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
+http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52885.ts
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/52885
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
+http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/27510.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
+http://xdplay.tv:8080//live/dannyrx15/jvgKdjsjKC/27510.ts
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/27510
+
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ENTERTAINMENT (01)
 http://190.93.224.42/ENTERTAINMENT/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ENTERTAINMENT (02)
 http://190.93.224.42/ENTERTAINMENT/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",☆ ESPN DEPORTES (opt1) 
-http://mains.services:2086/507Vej3h3S/4632273/66568
-#EXTINF:-1 group-title="🇵🇪PERU",☆ ESPN DEPORTES (opt2) 
-http://mains.best:2086/3003556325/2772007/66568
-#EXTINF:-1 group-title="🇵🇪PERU",☆ ESPN DEPORTES (opt3) 
-http://mains.services:2086/640939802963/IDC01478!/66568 
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ESPN-PREMIUM (01)
 http://190.93.224.42/ESPN-PREMIUM/index.m3u8
@@ -12207,36 +12278,13 @@ http://190.93.224.42/ESPN-7/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① ESPN 7 (02)
 http://190.93.224.42/ESPN-7/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① EXITOSA (01)
-http://190.93.224.42/EXITOSA/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① EXITOSA (02)
-http://190.93.224.42/EXITOSA/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸☆ ESPN DEPORTES (opt1) 
+http://mains.services:2086/507Vej3h3S/4632273/66568
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸☆ ESPN DEPORTES (opt2) 
+http://mains.best:2086/3003556325/2772007/66568
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸☆ ESPN DEPORTES (opt3) 
+http://mains.services:2086/640939802963/IDC01478!/66568 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sm EXITOSA
-http://181.224.255.210:8001/play/a0sm/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0so EXITOSA
-http://181.224.255.210:8001/play/a0so/index.m3u8?hls
-
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
-http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52884.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
-http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52884.ts
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HQ
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/52884
-
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
-http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52885.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
-http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/52885.ts
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *HD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/52885
-
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
-http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/27510.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
-http://xdplay.tv:8080//live/dannyrx15/jvgKdjsjKC/27510.ts
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/691_Exitosa.png" group-title="🇵🇪PERU",🇵🇪* PE | EXITOSA *FHD
-http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/27510
 
 
 
@@ -12245,9 +12293,9 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg" group-title="🇵🇪PERU",🇪🇨☑ France 24 Español | News   
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg" group-title="🇵🇪PERU",🇪🇸☑ France 24 Español | News   
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg" group-title="🇵🇪PERU",🇪🇨☑ France 24 Español | News   
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg" group-title="🇵🇪PERU",🇪🇸☑ France 24 Español | News   
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 
 
@@ -12266,21 +12314,49 @@ http://190.93.224.42/FX/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① FX (02)
 http://190.93.224.42/FX/index.mpd
 
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *HD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1838.ts
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *HD (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1838.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *HD (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1838
+
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *FHD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1839.ts
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *FHD (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1839.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* FOX DEPORTES *FHD (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1839
+
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 G 🇵🇪 Peru 🌎📺
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① GLOBAL TELEVISION 13 ATV PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/GLOBAL/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① GLOBAL TELEVISION 13 ATV PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/GLOBAL/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① GLOBAL TELEVISION 13 ATV PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/GLOBAL/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① GLOBAL TELEVISION 13 ATV PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/GLOBAL/playlist.mpd
+
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① GOLDEN (01)
 http://190.93.224.42/GOLDEN/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① GOLDEN (02)
 http://190.93.224.42/GOLDEN/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① GLOBAL TELEVISION ATV PE (01)
-http://190.93.224.42/GLOBAL/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① GLOBAL TELEVISION ATV PE (02)
-http://190.93.224.42/GLOBAL/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a019 GLOBAL TV ATV PE | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a019/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a085 GLOBAL TV ATV PE | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a085/index.m3u8
+
 
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar" tvg-logo="https://i.imgur.com/FqFxog1.png" group-title="🇵🇪PERU",🇪🇸☑ Garage TV Latin America | Auto
 https://stream1.sersat.com/hls/garagetv.m3u8
@@ -12335,30 +12411,23 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① IPE PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① IPE 7.4 PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/IPE/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① IPE PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① IPE 7.4 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/IPE/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① IPE 7.4 PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/IPE/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① IPE 7.4 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/IPE/playlist.mpd
 
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *HD
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *SD
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1152.m3u8
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *HD
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *SD
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1152.ts
-#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *HD
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪* iPE *SD
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1152
 
 
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 J 🇵🇪 Peru 🌎📺
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-
-#EXTINF:-1 tvg-id="JNETV.pe@SD" tvg-logo="https://i.imgur.com/b25XfCj.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ JNE TV | Legislative PE
-https://live20.bozztv.com/akamaissh101/ssh101/jnetv/playlist.m3u8
-#EXTINF:-1 tvg-id="JN19.pe" tvg-logo="https://i.imgur.com/dudxyqk.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ JN19 | Religious
-https://servilive.com:3028/live/jntv19live.m3u8
 
 
 
@@ -12367,23 +12436,33 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KanalDDrama.tr@SD" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="🇵🇪PERU",🇪🇸☑ Vive Kanal D Drama | 1080ᴾ
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① KARIBENA PE |ᴰ+ 720ᴾ (01)
+http://190.93.224.42/KARIBENA/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① KARIBENA PE |ᴰ+ 720ᴾ (02)
+http://190.93.224.42/KARIBENA/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① KARIBENA PE |ᴰ+ 720ᴾ (03)
+http://190.93.224.42/KARIBENA/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① KARIBENA PE |ᴰ+ 720ᴾ (04)
+http://190.93.224.42/KARIBENA/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sx Karibena 720ᴾ (01)
+http://181.224.255.210:8001/play/a0sx/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sx Karibena 720ᴾ (02)
+http://181.224.255.210:8001/play/a0sx/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sx Karibena 720ᴾ (03)
+http://181.224.255.210:8001/play/a0sx/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1425_Kanal_D_Drama.png" group-title="🇵🇪PERU",🇪🇸① KANAL-D-DRAMA (01)
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1425_Kanal_D_Drama.png" group-title="🇵🇪PERU",🇪🇸① KANAL-D-DRAMA (02)
+http://190.93.224.42/KANAL-D-DRAMA/index.mpd
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1425_Kanal_D_Drama.png" group-title="🇵🇪PERU",🇪🇸☑ Vive Kanal D Drama | 1080ᴾ
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-canelatv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1425" tvg-name="Kanal D Drama" tvg-logo="https://cdn.m3u.cl/logo/1425_Kanal_D_Drama.png" group-title="🇵🇪PERU",🇪🇸☑ Kanal D Drama | 1080ᴾ
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-canelatv/playlist.mpd?PlaylistM3UCL
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① KANAL-D-DRAMA (01)
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① KANAL-D-DRAMA (02)
-http://190.93.224.42/KANAL-D-DRAMA/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① KARIBENA PE (01)
-http://190.93.224.42/KARIBENA/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① KARIBENA PE (02)
-http://190.93.224.42/KARIBENA/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sx Karibena
-http://181.224.255.210:8001/play/a0sx/index.m3u8?hls
 
 
 
@@ -12391,6 +12470,7 @@ http://181.224.255.210:8001/play/a0sx/index.m3u8?hls
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸☑ ᶜᴬᴺᴬᴸLove Nature en Espanol | 1080ᴾ
 https://amg01515-amg01515c17-xumo-us-2489.playouts.now.amagi.tv/bamus-lovenaturespanish-roku/playlist.m3u8
@@ -12402,18 +12482,30 @@ http://190.93.224.42/LOVE-NATURE/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LOVE-NATURE (02)
 http://190.93.224.42/LOVE-NATURE/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LA-TELE ATV (01)
-http://190.93.224.42/LA-TELE/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LA-TELE ATV (02)
-http://190.93.224.42/LA-TELE/index.mpd
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LATINA PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LATINA 2 PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/LATINA/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LATINA PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LATINA 2 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/LATINA/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LATINA 2 PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/LATINA/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LATINA 2 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/LATINA/playlist.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pk LATINA TV
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LA-TELE ATV |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LA-TELE ATV |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/LA-TELE/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LA-TELE ATV |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/LA-TELE/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① LA-TELE ATV |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/LA-TELE/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pk LATINA TV PE 720ᴾ (01)
 http://181.224.255.210:8001/play/a0pk/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pk LATINA TV PE 720ᴾ (02)
+http://181.224.255.210:8001/play/a0pk/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pk LATINA TV PE 720ᴾ (03)
+http://181.224.255.210:8001/play/a0pk/index.mpd
 
 #EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latinaᴾᴱᴿᵘ (opt1) 
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
@@ -12436,34 +12528,13 @@ https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt5)
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/mono.m3u8
-#EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt6)
-https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/main.m3u8
-#EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt7)
-https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/chunks.m3u8
-#EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-logo="https://i.imgur.com/q0dAWyj.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt8)
-https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/index.mpd
-
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latinaᴾᴱᴿᵘ (opt1) x
-https://redirector.rudo.video/hls-video/plus226/latina/latina.smil/index.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latinaᴾᴱᴿᵘ (opt2) 
-https://redirector.rudo.video/hls-video/plus226/latina/latina.smil/master.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latinaᴾᴱᴿᵘ (opt3) 
-https://redirector.rudo.video/hls-video/plus226/latina/latina.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt1) x
-https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina2/latina2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt2) 
-https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina2/latina2.smil/master.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪☑ Latina Clasicosᴾᴱᴿᵘ (opt3) 
-https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina2/latina2.smil/index.m3u8
-
-
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *HQ
+#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *SD
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1138.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *HQ
+#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *SD
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1138.ts
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *HQ
+#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *SD
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1138
 
 #EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *HD
@@ -12480,7 +12551,12 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1137.ts
 #EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="🇵🇪PERU",🇵🇪* LATINA *FHD
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1137
 
-
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pk LATINA TV 480ᴾ (01)
+http://181.224.255.210:8001/play/a0pk/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pk LATINA TV 480ᴾ (02)
+http://181.224.255.210:8001/play/a0pk/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0pk LATINA TV 480ᴾ (03)
+http://181.224.255.210:8001/play/a0pk/mono.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 L1MAX 🇵🇪 Peru 🌎📺
@@ -12489,81 +12565,107 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LIGA-1-MAX PE (01)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪① LIGA-1-MAX PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① LIGA-1-MAX PE (02)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪① LIGA-1-MAX PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/LIGA-1-MAX/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪① LIGA-1-MAX PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/LIGA-1-MAX/index.mpd
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪① LIGA-1-MAX PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/LIGA-1-MAX/playlist.mpd
 
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (01)
+http://181.224.255.210:8001/play/a0sb/index.m3u8?hls
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (02)
+http://181.224.255.210:8001/play/a0sb/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a0sb Liga1 Max | PE LAT 1080ᴾ (03)
+http://181.224.255.210:8001/play/a0sb/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LALIGA TV *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LALIGA TV *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LALIGA TV *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1830
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HQ (opt1)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU Pᵉʳᵘ *FHD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1829
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *FHD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1829
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* L1 MAX PERU *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95657.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95657.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *SD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95657
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95416.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95416.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA1MAX PERU *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95416
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101849.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101849.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *FHD(opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/101849
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101850.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/101850.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 MAX PERU *HQ (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/101850
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/108592.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/108592.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/108592
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/109549.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *HD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA 1 PERU *SD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/109549
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95417.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD | (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95417
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95337.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95337.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HD (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *FHD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95337
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95656.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt2)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt2)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/95656.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇵🇪* LIGA1 PERU *HQ (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/95656
+
 
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* SKY SPORTS Premier League | LALIGA *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/30423.m3u8
@@ -12579,11 +12681,30 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LaLiga TV | por M+ *HD (opt3)
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1830
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪☑a12t L1 Max (1080p)
-http://38.183.182.166:8000/play/a12t/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/2000.ts
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/2000.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇪🇸* LIGA DE CAMPEONES | por M+ *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/2000
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sf L1 Max
-http://181.224.255.210:8001/play/a0sf/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *FHD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *FHD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1830.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *FHD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1830
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1999.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="🇵🇪PERU",🇺🇸* LALIGA TV *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1999
+
+
+
+
 
 
 
@@ -12598,27 +12719,29 @@ https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
 
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪ᵀᵛ¹ Movistar Deportes CMD (PE)
-http://disfruta.net:80/live/fpavas/raZFGMA7GT/2902.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪ᵀᵛ² Movistar Deportes CMD (PE)
-http://disfruta.net:80/live/fpavas/raZFGMA7GT/2902.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪ᵀᵛ² Movistar Deportes CMD (PE)
-http://disfruta.net:80/fpavas/raZFGMA7GT/2902
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR PLUS Pᵉʳᵘ *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1827.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR PLUS Pᵉʳᵘ *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1827.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR PLUS Pᵉʳᵘ *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1827
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1828.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1828
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* Deportes por M+ *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1994.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* Deportes por M+ *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1994.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* Deportes por M+ *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1994
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *FHD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *FHD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1829.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* MOVISTAR DEPORTES Pᵉʳᵘ *FHD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1829
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* SP | MOVISTAR LALIGA *HD
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29079.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* SP | MOVISTAR LALIGA *FHD
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29080.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* SP | MOVISTAR LALIGA *HQ
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29081.ts
 
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* SP | LALIGA 1 por M+ *FHD
+http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/29082.ts
 
 
 
@@ -12627,10 +12750,14 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① NATIVA-TV PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① NATIVA-TV PE |ᴰ+ 720ᴾ (01)
 http://190.93.224.42/NATIVA-TV/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① NATIVA-TV PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① NATIVA-TV PE |ᴰ+ 720ᴾ (02)
+http://190.93.224.42/NATIVA-TV/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① NATIVA-TV PE |ᴰ+ 720ᴾ (03)
 http://190.93.224.42/NATIVA-TV/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① NATIVA-TV PE |ᴰ+ 720ᴾ (04)
+http://190.93.224.42/NATIVA-TV/playlist.mpd
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① NICKELODEON (01)
 http://190.93.224.42/NICK/index.m3u8
@@ -12652,13 +12779,6 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/17280.ts
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/17280
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt1)
-http://mains.services:2086/640939802963/IDC01478!/66591
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/66591
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt3) 
-http://mains.best:2086/3003556325/2772007/66591 
-
 
 
 
@@ -12667,10 +12787,15 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① OVACION PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① OVACION PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/OVACION/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① OVACION PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① OVACION PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/OVACION/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① OVACION PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/OVACION/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① OVACION PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/OVACION/playlist.mpd
+
 
 #EXTINF:-1 tvg-id="699" tvg-name="🇵🇪PERU" tvg-logo="https://cdn.m3u.cl/logo/699_Ovacion.png" group-title="🇵🇪PERU",🇵🇪☑ ᴰᴱᴾᴼᴿᵀᴱˢOvacion | PE
 https://5c3fb01839654.streamlock.net:1963/iptvovacion1/liveovacion1tv/playlist.m3u8
@@ -12691,20 +12816,32 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PANAMERICANA 5 PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/PANAMERICANA/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PANAMERICANA 5 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/PANAMERICANA/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PANAMERICANA 5 PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/PANAMERICANA/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PANAMERICANA 5 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/PANAMERICANA/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PBO PE |ᴰ+ 720ᴾ (01)
+http://190.93.224.42/PBO/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PBO PE |ᴰ+ 720ᴾ (02)
+http://190.93.224.42/PBO/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PBO PE |ᴰ+ 720ᴾ (03)
+http://190.93.224.42/PBO/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① PBO PE |ᴰ+ 720ᴾ (04)
+http://190.93.224.42/PBO/playlist.mpd
+
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PASIONES (01)
 http://190.93.224.42/PASIONES/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PASIONES (02)
 http://190.93.224.42/PASIONES/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PBO PE (01)
-http://190.93.224.42/PBO/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PBO PE (02)
-http://190.93.224.42/PBO/index.mpd
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a016 PANAMERICANA TV PE | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a016/index.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PANAMERICANA PE (01)
-http://190.93.224.42/PANAMERICANA/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① PANAMERICANA PE (02)
-http://190.93.224.42/PANAMERICANA/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Panamericana_tv_2009.png" group-title="🇵🇪PERU",🇵🇪* PANAMERICANA *HQ
@@ -12729,15 +12866,6 @@ http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1142.ts
 http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1142
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt1)
-http://mains.services:2086/640939802963/IDC01478!/66591
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt2) 
-http://mains.services:2086/507Vej3h3S/4632273/66591
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt3) 
-http://mains.best:2086/3003556325/2772007/66591 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/Per%C3%BA_M%C3%A1gico_%28Logo_2014%29.png" group-title="🇵🇪PERU",🇵🇪☆ LATINO : PERU MAGICO | CANAL N (opt4) 
-http://mains.services:2086/4523074511/3178768/66591
-
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 R 🇵🇪 Peru 🌎📺
@@ -12745,11 +12873,17 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① RPP PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① RPP 10 PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/RPP/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① RPP PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① RPP 10 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/RPP/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① RPP 10 PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/RPP/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① RPP 10 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/RPP/playlist.mpd
 
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a018 RPP NOTICIAS | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a018/index.m3u8
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | RPP TV *HQ
 http://xdplay.tv:8080/live/dannyrx15/jvgKdjsjKC/17281.m3u8
@@ -12794,10 +12928,12 @@ http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① STUDIO-UNIVERSAL (02)
 http://190.93.224.42/STUDIO-UNIVERSAL/index.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE 720ᴾ (01)
 http://181.224.255.210:8001/play/a0rs/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE
-http://181.224.255.210:8001/play/a0rs/index.mpd?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE 720ᴾ (02)
+http://181.224.255.210:8001/play/a0rs/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE 720ᴾ (03)
+http://181.224.255.210:8001/play/a0rs/index.mpd
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪☆ SUR PERU USA (opt1) 
 http://mains.services:2086/640939802963/IDC01478!/66592
@@ -12805,8 +12941,6 @@ http://mains.services:2086/640939802963/IDC01478!/66592
 http://mains.services:2086/507Vej3h3S/4632273/66592
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪☆ SUR PERU USA (opt3) 
 http://mains.best:2086/3003556325/2772007/66592 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪☆ SUR PERU USA (opt4) 
-http://mains.services:2086/4523074511/3178768/66592
 
 
 
@@ -12823,6 +12957,57 @@ https://video03.logicahost.com.br/soltv/soltv/playlist.m3u8
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① TV-PERU 7 NOTICIAS |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/TV-PERU/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① TV-PERU 7 NOTICIAS |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/TV-PERU/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① TV-PERU 7 NOTICIAS |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/TV-PERU/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① TV-PERU 7 NOTICIAS |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/TV-PERU/playlist.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0ss TV PERU 480p (01)
+http://181.224.255.210:8001/play/a0ss/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0ss TV PERU 480p (02)
+http://181.224.255.210:8001/play/a0ss/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0ss TV PERU 480p (03)
+http://181.224.255.210:8001/play/a0ss/index.mpd
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0rp TELELIMA 1080p (01)
+http://181.224.255.210:8001/play/a0rp/index.m3u8?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0rp TELELIMA 1080p (02)
+http://181.224.255.210:8001/play/a0rp/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0rp TELELIMA 1080p (03)
+http://181.224.255.210:8001/play/a0rp/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a081 TV PERU NOTICIAS PE | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a081/index.m3u8
+
+
+#EXTINF:-1 tvg-id="686" tvg-name="TVperuanisima" tvg-logo="https://cdn.m3u.cl/logo/686_TVperuanisima.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ TVperuanisima | PE (01)
+https://k20.usastreams.com:8081/tvperuanisima/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="686" tvg-name="TVperuanisima" tvg-logo="https://cdn.m3u.cl/logo/686_TVperuanisima.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ TVperuanisima | PE (02)
+https://k20.usastreams.com:8081/tvperuanisima/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVUNO.pe" tvg-logo="https://i.imgur.com/dht94P4.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ ᶜᴬᴺᴬᴸTVUNO PE | Music (01)
+https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVUNO.pe" tvg-logo="https://i.imgur.com/dht94P4.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ ᶜᴬᴺᴬᴸTVUNO PE | Music (02)
+https://streamtv.onliv3.online:1936/karibtv/karibtv/index.m3u8
+
+#EXTINF:-1 tvg-id="Teleselva.pe" tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ ᶜᴬᴺᴬᴸTLS Teleselva Satipo PE (01)
+https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
+#EXTINF:-1 tvg-id="TurboMixRadioTV.pe" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ ᶜᴬᴺᴬᴸTurbo Mix Radio TV Cajamarca PE (360p) [Music]
+https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (01)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1132.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (02)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1132.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (03)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1132
+
+
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① TNT (01)
 http://190.93.224.42/TNT/index.m3u8
@@ -12844,20 +13029,19 @@ http://190.93.224.42/TELEMUNDO/index.m3u8
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① TELEMUNDO INTERNACIONAL (02)
 http://190.93.224.42/TELEMUNDO/index.mp
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① TV-PERU (01)
-http://190.93.224.42/TV-PERU/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① TV-PERU (02)
-http://190.93.224.42/TV-PERU/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TyC Sports AR *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TyC Sports AR *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1832.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TyC Sports AR *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1832
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0ss TV PERU
-http://181.224.255.210:8001/play/a0ss/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0ss TV PERU
-http://181.224.255.210:8001/play/a0ss/index.mpd?hls
-
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rp TELELIMA
-http://181.224.255.210:8001/play/a0rp/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rp TELELIMA
-http://181.224.255.210:8001/play/a0rp/index.mpd?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TDP TELEDEPORTE RTVE *HD (opt1)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1824.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TDP TELEDEPORTE RTVE *HD (opt2)
+http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1824.ts
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TDP TELEDEPORTE RTVE *HD (opt3)
+http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1824
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸* TENNIS 2 *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1822.m3u8
@@ -12940,19 +13124,6 @@ http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/59458
 
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (opt1)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1132.ts
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (opt2)
-http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1132.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* TV AGRO *HD (opt3)
-http://xdgo.live:8080/dannyrx15/jvgKdjsjKC/1132
-
-
-
-#EXTINF:-1 tvg-id="686" tvg-name="TVperuanisima" tvg-logo="https://cdn.m3u.cl/logo/686_TVperuanisima.png" group-title="🇵🇪PERU",🇵🇪☑ᴾᴱᴿᵘ TVperuanisima | PE
-https://k20.usastreams.com:8081/tvperuanisima/index.m3u8?PlaylistM3UCL
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 U 🇵🇪 Peru 🌎📺
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
@@ -12965,6 +13136,21 @@ http://190.93.224.42/UNIVISION/index.mpd
 
 
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 V 🇵🇪 Peru 🌎📺
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🇵🇪PERU",✝️ᴱˣᵀᴿᴱᴹᴬ ᵀᵛ ♥🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻♥
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① VIVA-TV 11 PE |ᴰ+ 1080ᴾ (01)
+http://190.93.224.42/VIVA-TV/index.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① VIVA-TV 11 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/VIVA-TV/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① VIVA-TV 11 PE |ᴰ+ 1080ᴾ (03)
+http://190.93.224.42/VIVA-TV/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① VIVA-TV 11 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/VIVA-TV/playlist.mpd
+
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🇵🇪PERU",✝️ᴱᴺᴸᴬᶜᴱ ᵀᵛ 📺🌎 🇵🇪 W 🇵🇪 Peru 🌎📺
@@ -12973,15 +13159,24 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① WILLAX PE (01)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① WILLAX TELEVISION 12 PE |ᴰ+ 1080ᴾ (01)
 http://190.93.224.42/WILLAX/index.m3u8
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸① WILLAX PE (02)
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① WILLAX TELEVISION 12 PE |ᴰ+ 1080ᴾ (02)
+http://190.93.224.42/WILLAX/playlist.m3u8
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① WILLAX TELEVISION 12 PE |ᴰ+ 1080ᴾ (03)
 http://190.93.224.42/WILLAX/index.mpd
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪① WILLAX TELEVISION 12 PE |ᴰ+ 1080ᴾ (04)
+http://190.93.224.42/WILLAX/playlist.mpd
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sp WILLAX
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sp WILLAX 480ᴾ (01)
 http://181.224.255.210:8001/play/a0sp/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sp WILLAX
-http://181.224.255.210:8001/play/a0sp/index.mpd?hls
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sp WILLAX 480ᴾ (02)
+http://181.224.255.210:8001/play/a0sp/index.m4s
+#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪a0sp WILLAX 480ᴾ (03)
+http://181.224.255.210:8001/play/a0sp/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🇵🇪PERU",🇵🇪a082 WILLAX TV | LAT ˢᴰ480ᴾ
+http://38.224.231.176:8000/play/a082/index.m3u8
 
 
 #EXTINF:-1 group-title="🇵🇪PERU",🇵🇪* PE | WILLAX *HQ
@@ -13021,8 +13216,6 @@ http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/80886
 
 
 
-#EXTINF:-1 group-title="🇵🇪PERU",🇵🇪©a07k WILLAX TV x
-http://179.1.146.21:8000/play/a07k/index.m3u8
 
 
 
@@ -13041,7 +13234,7 @@ http://181.224.255.210:8001/play/a0sn/index.m3u8?hls
 http://181.224.255.210:8001/play/a0sy/index.m3u8?hls
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0fv BETHEL TV PE
 http://181.224.255.210:8001/play/a0fv/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0zv BETHEL TV PE
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0zv BETHEL TV PE x
 http://181.224.255.210:8001/play/a0zv/index.m3u8?hls
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sm EXITOSA PE
 http://181.224.255.210:8001/play/a0sm/index.m3u8?hls
@@ -13051,7 +13244,7 @@ http://181.224.255.210:8001/play/a0so/index.m3u8?hls
 http://181.224.255.210:8001/play/a0sx/index.m3u8?hls
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0pk LATINA TV PE
 http://181.224.255.210:8001/play/a0pk/index.m3u8?hls
-#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sf L1 Max PE
+#EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0sf L1 Max PE x
 http://181.224.255.210:8001/play/a0sf/index.m3u8?hls
 #EXTINF:-1 group-title="🇵🇪PERU",🇪🇸a0rs SUMAC TV PE
 http://181.224.255.210:8001/play/a0rs/index.m3u8?hls
